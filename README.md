@@ -4,10 +4,10 @@ Oiii! Eu sou a Mérilyn Aroucha
   <table style="border-collapse: collapse;">
     <tr>
       <td style="border: none; padding: 0;">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Merilyn2001&show_icons=true&theme=radical" alt="Merilyn Aroucha GitHub Stats" />
+        <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Merilyn2001&show_icons=true&theme=radical&hide_border=true" alt="Merilyn Aroucha GitHub Stats" />
       </td>
       <td style="border: none; padding: 0;">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Merilyn2001&layout=compact&theme=radical" alt="Most Used Languages" />
+        <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Merilyn2001&layout=compact&theme=radical&hide_border=true" alt="Most Used Languages" />
       </td>
     </tr>
   </table>
@@ -22,7 +22,7 @@ Oiii! Eu sou a Mérilyn Aroucha
   <img align="center" alt="Merilyn-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="Merilyn-Csharp" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg">
 </div>
-  
+
 ##
 
 <div align="center"> 
@@ -43,6 +43,9 @@ Oiii! Eu sou a Mérilyn Aroucha
   </table>
 </div>
 
-### ID do Free Fire: 2083533830
+<div align="center">
+  <h3>🎮 Meu espaço gamer</h3>
+  <img src="https://img.shields.io/badge/Free%20Fire-ID%3A%202083533830-FFBB00?style=for-the-badge&logo=fire&logoColor=white" alt="Meu ID no Free Fire"/>
+</div>
 
 ![Snake animation](https://github.com/Merilyn2001/Merilyn2001/blob/output/github-contribution-grid-snake.svg)
